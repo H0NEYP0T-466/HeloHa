@@ -1,3 +1,5 @@
+![HeloHa project banner](docs/assets/banner.svg)
+
 # HeloHa 💬
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/HeloHa?style=for-the-badge&color=brightgreen)
