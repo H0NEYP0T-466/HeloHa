@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">HeloHa</title><desc id="desc">Softly sculpted, overlapping translucent chat bubbles on a sky-blue background, evoking the Kotlin group messaging app.</desc>
-<defs>
-<radialGradient id="bg" cx=".5" cy=".38" r=".88"><stop stop-color="#f1fbfd"/><stop offset=".7" stop-color="#b6dce9"/><stop offset="1" stop-color="#8eb9d0"/></radialGradient>
-<linearGradient id="a" x2="0" y2="1"><stop stop-color="#f7ffff"/><stop offset=".24" stop-color="#dff4f7"/><stop offset="1" stop-color="#91cce1"/></linearGradient>
-<linearGradient id="b" x2=".4" y2="1"><stop stop-color="#6eb5ce"/><stop offset=".45" stop-color="#4287ac"/><stop offset="1" stop-color="#245c85"/></linearGradient>
-<linearGradient id="c" x2="0" y2="1"><stop stop-color="#daeff4"/><stop offset="1" stop-color="#95c3d9"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-<g transform="translate(165 141) rotate(-10) scale(.9)">
-<ellipse cx="0" cy="132" rx="117" ry="19" fill="#316884" opacity=".15"/><path d="M-112-92H95Q128-92 128-57V27Q128 62 95 62H-20L-69 101V62H-112Q-143 62-143 27V-57Q-143-92-112-92Z" fill="#4a86a3" opacity=".24" transform="translate(7 14)"/>
-<path d="M-112-92H95Q128-92 128-57V27Q128 62 95 62H-20L-69 101V62H-112Q-143 62-143 27V-57Q-143-92-112-92Z" fill="url(#a)" stroke="#fff" stroke-width="3"/><path d="M-113-80H94Q116-80 116-57" fill="none" stroke="#fff" stroke-width="5" opacity=".65" stroke-linecap="round"/>
-<g fill="#397ca0"><circle cx="-61" cy="-15" r="18"/><circle cx="-7" cy="-15" r="18"/><circle cx="47" cy="-15" r="18"/></g><g fill="#e5f7fa" opacity=".55"><circle cx="-67" cy="-21" r="5"/><circle cx="-13" cy="-21" r="5"/><circle cx="41" cy="-21" r="5"/></g>
-</g>
-<g transform="translate(1037 146) rotate(11) scale(.9)">
-<ellipse cx="0" cy="132" rx="118" ry="19" fill="#316884" opacity=".2"/><path d="M-95-93H112Q144-93 144-59V25Q144 60 112 60H64V101L16 60H-95Q-128 60-128 25V-59Q-128-93-95-93Z" fill="#316884" opacity=".3" transform="translate(7 12)"/>
-<path d="M-95-93H112Q144-93 144-59V25Q144 60 112 60H64V101L16 60H-95Q-128 60-128 25V-59Q-128-93-95-93Z" fill="url(#b)" stroke="#d8f5ff" stroke-width="2"/><path d="M-94-83H109Q132-83 132-59" stroke="#b3dbe9" fill="none" stroke-width="4" stroke-linecap="round" opacity=".65"/>
-<g fill="#f1fcff"><circle cx="-47" cy="-15" r="18"/><circle cx="7" cy="-15" r="18"/><circle cx="61" cy="-15" r="18"/></g>
-</g>
-<g transform="translate(600 160)" text-anchor="middle"><text y="23" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="bold" letter-spacing="-6" fill="#205674">HeloHa</text><text y="66" font-family="Arial,sans-serif" font-size="29" fill="#396981">Stay in the conversation.</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>HeloHa</title><desc>Friends arrange a study session in a group chat.</desc>
+<path fill="#ede6ff" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#362353">
+<text x="58" y="154" font-size="123" font-weight="bold" letter-spacing="-6">HeloHa</text>
+<text x="65" y="216" font-size="35">Real-time group chat</text>
+<path fill="white" d="M633 36h294a37 37 0 0 1 0 74H596V73a37 37 0 0 1 37-37"/>
+<text x="632" y="83" font-size="31">Study group at 5?</text>
+<path fill="#6036af" d="M862 125h245a37 37 0 0 1 37 37v37H862a37 37 0 0 1 0-74"/>
+<text x="862" y="173" font-size="31" fill="white">See you there!</text>
+<circle cx="544" cy="79" r="32" fill="#ffbc83"/>
+<circle cx="544" cy="231" r="32" fill="#83d6bf"/>
+<text x="533" y="90" font-size="32">A</text><text x="534" y="242" font-size="32">Z</text>
+<rect x="596" y="199" width="150" height="64" rx="32" fill="white"/>
+<circle cx="641" cy="231" r="8"/><circle cx="671" cy="231" r="8"/><circle cx="701" cy="231" r="8"/>
+</g></svg>
